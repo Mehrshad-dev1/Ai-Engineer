@@ -1,0 +1,319 @@
+[
+  {
+    "id": "A2-01",
+    "level": "A2",
+    "text": "My name is Sara. I am student at a big university.Every day I go to the university by bus. I like my teacher because she help me a lot.",
+    "errors": [
+      {
+        "wrong": "I am student",
+        "correct": "I am a student",
+        "type": "grammar"
+      },
+      {
+        "wrong": "she help me",
+        "correct": "she helps me",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "A2-02",
+    "level": "A2",
+    "text": "Yesterday I go to the market with my mother. We buyed some apples and two kilos of rice. The market was very crowded.",
+    "errors": [
+      {
+        "wrong": "I go to the market",
+        "correct": "I went to the market",
+        "type": "grammar"
+      },
+      {
+        "wrong": "buyed",
+        "correct": "bought",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "A2-03",
+    "level": "A2",
+    "text": "I have two brother and one sister. My brothers are older than me. We lives in a small house near the park.",
+    "errors": [
+      {
+        "wrong": "two brother",
+        "correct": "two brothers",
+        "type": "grammar"
+      },
+      {
+        "wrong": "We lives",
+        "correct": "We live",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "A2-04",
+    "level": "A2",
+    "text": "Last weekend we visited our grandparents. They have a beautiful garden. I played with there dog all afternoon.",
+    "errors": [
+      {
+        "wrong": "there dog",
+        "correct": "their dog",
+        "type": "word_choice"
+      }
+    ]
+  },
+  {
+    "id": "A2-05",
+    "level": "A2",
+    "text": "Tomorow I will meet my friend at the cinema. The film start at seven o'clock. After that we will eat pizza.",
+    "errors": [
+      {
+        "wrong": "Tomorow",
+        "correct": "Tomorrow",
+        "type": "spelling"
+      },
+      {
+        "wrong": "The film start",
+        "correct": "The film starts",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "A2-06",
+    "level": "A2",
+    "text": "My mother is a good cook. She make delicious soup every Friday. I always eat too much, and then I feel sleeping.",
+    "errors": [
+      {
+        "wrong": "She make",
+        "correct": "She makes",
+        "type": "grammar"
+      },
+      {
+        "wrong": "feel sleeping",
+        "correct": "feel sleepy",
+        "type": "word_choice"
+      }
+    ]
+  },
+  {
+    "id": "A2-07",
+    "level": "A2",
+    "text": "Anna lives in a small town near the sea. Every morning she walks to the bakery and buys fresh bread. Her neighbor often joins her, and they talk about the weather.",
+    "errors": []
+  },
+  {
+    "id": "A2-08",
+    "level": "A2",
+    "text": "I usually wake up at seven o'clock. I have breakfast with my family and then I take the bus to work. In the evening I like to read a book or watch a film.",
+    "errors": []
+  },
+  {
+    "id": "B1-01",
+    "level": "B1",
+    "text": "Last summer I traveled to Italy with my cousins. We stayed in a small hotel near the beach, and the weather was wonderful. I have never saw such a beautiful place before. Next year I hope to going back.",
+    "errors": [
+      {
+        "wrong": "have never saw",
+        "correct": "have never seen",
+        "type": "grammar"
+      },
+      {
+        "wrong": "hope to going",
+        "correct": "hope to go",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B1-02",
+    "level": "B1",
+    "text": "My brother is working in a bank since three years. He says the job is stressful but well paid. Sometimes he comes home very late, so we don't see him much.",
+    "errors": [
+      {
+        "wrong": "is working in a bank since three years",
+        "correct": "has been working in a bank for three years",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B1-03",
+    "level": "B1",
+    "text": "If I will have enough money next year, I will buy a new laptop. My old one is very slow and it often crashes. I am looking forward to start using a faster computer.",
+    "errors": [
+      {
+        "wrong": "If I will have",
+        "correct": "If I have",
+        "type": "grammar"
+      },
+      {
+        "wrong": "forward to start",
+        "correct": "forward to starting",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B1-04",
+    "level": "B1",
+    "text": "The meeting was cancelled because of the heavy snow. Many people could not arrive to the office, so the manager decided to postpone it until Monday. Everyone agreed that it was the best solution.",
+    "errors": [
+      {
+        "wrong": "arrive to the office",
+        "correct": "arrive at the office",
+        "type": "preposition"
+      }
+    ]
+  },
+  {
+    "id": "B1-05",
+    "level": "B1",
+    "text": "I am interested on learning Spanish because many of my colleagues speaks it. I started a course last month, and the teacher gives us a lot of homeworks. It is hard, but I enjoy it.",
+    "errors": [
+      {
+        "wrong": "interested on",
+        "correct": "interested in",
+        "type": "preposition"
+      },
+      {
+        "wrong": "colleagues speaks",
+        "correct": "colleagues speak",
+        "type": "grammar"
+      },
+      {
+        "wrong": "homeworks",
+        "correct": "homework",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B1-06",
+    "level": "B1",
+    "text": "When I was a child, I was used to play football in the street every evening. Now I don't have much free time, but I still try to excercise twice a week. I think that sport is very important for health.",
+    "errors": [
+      {
+        "wrong": "was used to play",
+        "correct": "used to play",
+        "type": "grammar"
+      },
+      {
+        "wrong": "excercise",
+        "correct": "exercise",
+        "type": "spelling"
+      }
+    ]
+  },
+  {
+    "id": "B1-07",
+    "level": "B1",
+    "text": "My neighbor recently adopted a puppy from the local shelter. At first the dog was shy, but now it follows her everywhere. She says that having a pet has made her much more active.",
+    "errors": []
+  },
+  {
+    "id": "B1-08",
+    "level": "B1",
+    "text": "I have been learning to cook for about six months. At the beginning I burned almost everything, but my dishes are getting better. Last week I made lasagna for my friends, and they asked for more.",
+    "errors": []
+  },
+  {
+    "id": "B2-01",
+    "level": "B2",
+    "text": "Despite of the heavy traffic, we arrived at the conference on time. The keynote speaker, whom I had been looking forward to hearing, delivered a thought-provoking presentation on renewable energy. Afterwards, several attendees asked questions which were really interesting.",
+    "errors": [
+      {
+        "wrong": "Despite of",
+        "correct": "Despite",
+        "type": "preposition"
+      }
+    ]
+  },
+  {
+    "id": "B2-02",
+    "level": "B2",
+    "text": "Had I known about the delay, I would have took a different flight. The airline neither informed us nor offered any compensation, which I find completly unacceptable. I intend to file a formal complaint.",
+    "errors": [
+      {
+        "wrong": "would have took",
+        "correct": "would have taken",
+        "type": "grammar"
+      },
+      {
+        "wrong": "completly",
+        "correct": "completely",
+        "type": "spelling"
+      }
+    ]
+  },
+  {
+    "id": "B2-03",
+    "level": "B2",
+    "text": "The number of students who study abroad have increased significantly over the past decade. Experts attribute this trend to cheaper flights and the availability of scholarships. However, not everyone can afford to live in a foreign country.",
+    "errors": [
+      {
+        "wrong": "have increased",
+        "correct": "has increased",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B2-04",
+    "level": "B2",
+    "text": "She suggested to postpone the launch until the software had been thoroughly tested. Her colleagues, who were under considerable pressure to meet the deadline, were reluctant to accept the proposal. In the end, the director sided with her.",
+    "errors": [
+      {
+        "wrong": "suggested to postpone",
+        "correct": "suggested postponing",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B2-05",
+    "level": "B2",
+    "text": "The new policy has been criticised by both employees and managers. Employees argue that it limits their flexibility, whereas managers fears that it will lead to a decrease in productivity. A compromise would be preferable then a prolonged dispute.",
+    "errors": [
+      {
+        "wrong": "managers fears",
+        "correct": "managers fear",
+        "type": "grammar"
+      },
+      {
+        "wrong": "preferable then",
+        "correct": "preferable to",
+        "type": "word_choice"
+      }
+    ]
+  },
+  {
+    "id": "B2-06",
+    "level": "B2",
+    "text": "I would rather to stay at home than go to the crowded festival this weekend. The last time I went, I lost my wallet and missed the last train. It was a experience I would not like to repeat.",
+    "errors": [
+      {
+        "wrong": "rather to stay",
+        "correct": "rather stay",
+        "type": "grammar"
+      },
+      {
+        "wrong": "a experience",
+        "correct": "an experience",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
+    "id": "B2-07",
+    "level": "B2",
+    "text": "Although remote work offers considerable flexibility, it can also blur the boundary between professional and personal life. Many employees report that they find it harder to switch off in the evening. Consequently, some companies have introduced rules that discourage after-hours emails.",
+    "errors": []
+  },
+  {
+    "id": "B2-08",
+    "level": "B2",
+    "text": "The documentary, which was filmed over five years, follows a group of scientists studying glaciers in Greenland. What impressed me most was how patiently they collected data despite the harsh conditions. I would recommend it to anyone interested in climate research.",
+    "errors": []
+  }
+]

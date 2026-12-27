@@ -1,0 +1,6 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Lite",
+  "split": "test",
+  "task_repo": null,
+  "created_at": "2026-12-20T14:01:24+00:00"
+}
