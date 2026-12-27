@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mcp-farsi-api-key",
+      "description": "کلید API (رمزی برای اتصال برنامه به روتر) که در داشبورد روتر (https://mcpfarsi.ir/dashboard) می‌سازید",
+      "password": true
+    }
+  ],
+  "servers": {
+    "mcp-farsi": {
+      "type": "http",
+      "url": "https://mcp.mcpfarsi.ir/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:mcp-farsi-api-key}"
+      }
+    }
+  }
+}
+
+

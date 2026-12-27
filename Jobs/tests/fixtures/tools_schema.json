@@ -1,0 +1,103 @@
+[
+  {
+    "name": "search_tools",
+    "title": "Search connected tools",
+    "description": "Find tools across the MCP servers the user connected (jobvision (Jobvision)). Returns server, tool and description for the best matches, with inputSchema for the top 2 per query (search a tool's name to get its schema); then use call_tool. Query in English, adding Persian words for Persian requests. Use queries for several searches in one call. No query lists every server and its tools.",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "query": {
+          "description": "What you want to do, e.g. \"search apartment ads in Tehran\". Empty to list everything.",
+          "type": "string",
+          "maxLength": 500
+        },
+        "queries": {
+          "description": "Several searches at once, e.g. one per part of the request; a tool's inputSchema is sent only at its first hit",
+          "minItems": 1,
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 500
+          }
+        },
+        "limit": {
+          "description": "Maximum results per query, default 5",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    },
+    "execution": {
+      "task_support": "forbidden"
+    },
+    "output_schema": null,
+    "icons": null,
+    "annotations": null,
+    "meta": null
+  },
+  {
+    "name": "call_tool",
+    "title": "Call a connected tool",
+    "description": "Call a tool on one of the user's connected MCP servers. Get the server id, tool name and arguments schema from search_tools first. Use calls to run several at once.",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "server": {
+          "description": "Server id from search_tools, e.g. \"divar\"",
+          "type": "string"
+        },
+        "tool": {
+          "description": "Tool name from search_tools, e.g. \"search_posts\"",
+          "type": "string"
+        },
+        "arguments": {
+          "description": "Arguments matching the tool's inputSchema",
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        },
+        "calls": {
+          "description": "Several calls at once instead of server/tool; the result is a JSON array of { server, tool, isError } plus result (the tool returned JSON) or text",
+          "minItems": 1,
+          "maxItems": 10,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "server": {
+                "type": "string"
+              },
+              "tool": {
+                "type": "string"
+              },
+              "arguments": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {}
+              }
+            },
+            "required": [
+              "server",
+              "tool"
+            ]
+          }
+        }
+      }
+    },
+    "execution": {
+      "task_support": "forbidden"
+    },
+    "output_schema": null,
+    "icons": null,
+    "annotations": null,
+    "meta": null
+  }
+]
